@@ -1,0 +1,33 @@
+export const MESSAGES = {
+  ERROR_TITLE: 'Something went wrong',
+  RETRY: 'Try Again',
+  UNABLE_TO_LOAD_PRODUCTS: 'Unable to load products.',
+  UNABLE_TO_LOAD_PRODUCT: 'Unable to load this product.',
+  PRODUCT_NOT_FOUND: 'Product not found.',
+  EMPTY_CART_TITLE: 'Your cart is empty',
+  EMPTY_CART_MESSAGE: 'Browse our collection and add items to get started.',
+  BROWSE_PRODUCTS: 'Browse Products',
+  EMPTY_CATALOG_TITLE: 'No products yet',
+  EMPTY_CATALOG_MESSAGE: 'Check back soon — new items are on the way.',
+  SHIPPING_NOTE: 'Shipping calculated at checkout',
+  VARIANT_UNAVAILABLE: 'This variant is currently unavailable',
+  ADD_TO_CART: 'Add to Cart',
+  ADDED_TO_CART: '✓ Added to Cart',
+  ADD_HINT: 'Adds the selected variant to your cart',
+  SELECT_VARIANT_HINT: 'Select an available variant first',
+  NETWORK_OFFLINE: 'Unable to connect. Please check your internet connection.',
+  NETWORK_TIMEOUT: 'Request timed out. Please try again.',
+  SERVER_ERROR: 'Something went wrong on our end. Please try again later.',
+  NOT_FOUND: 'The requested content could not be found.',
+  UNKNOWN_ERROR: 'An unexpected error occurred. Please try again.',
+} as const;
+
+export const LABELS = {
+  SALE: 'Sale',
+  SOLD_OUT: 'Sold out',
+  FROM_PREFIX: 'from ',
+  DESCRIPTION: 'Description',
+  INCREASE_QUANTITY: 'Increase quantity',
+  DECREASE_QUANTITY: 'Decrease quantity',
+  REMOVE_ITEM: 'Remove item',
+} as const;

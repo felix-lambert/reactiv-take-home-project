@@ -1,0 +1,17 @@
+node_modules/
+ios/Pods/
+ios/build/
+android/.gradle/
+android/app/build/
+android/build/
+*.hprof
+.DS_Store
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.env
+.env.*
